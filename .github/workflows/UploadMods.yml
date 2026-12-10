@@ -2,8 +2,8 @@ on:
   workflow_dispatch:
   push:
     branches:
-    - main
-    - stable
+      - main
+      - stable
     
 jobs:
   upload:
