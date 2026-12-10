@@ -7,4 +7,4 @@ on:
     
 jobs:
   upload:
-    uses: setankbattles/workflows/.github/workflows/XmlValidator.yml@refs/heads/main
+    uses: setankbattles/workflows/.github/workflows/XmlValidator.yml@main

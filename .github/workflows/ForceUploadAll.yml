@@ -3,4 +3,4 @@ on:
     
 jobs:
   upload:
-    uses: setankbattles/workflows/.github/workflows/forceUploadAll.yml@refs/heads/main
+    uses: setankbattles/workflows/.github/workflows/forceUploadAll.yml@main
