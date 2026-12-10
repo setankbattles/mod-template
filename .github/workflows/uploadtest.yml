@@ -7,4 +7,4 @@ on:
     
 jobs:
   upload:
-    uses: setankbattles/workflows/.github/workflows/Aristeas NewUniversalUpload.yml@v1
+    uses: setankbattles/workflows/.github/workflows/Aristeas NewUniversalUpload.yml@refs/heads/main
